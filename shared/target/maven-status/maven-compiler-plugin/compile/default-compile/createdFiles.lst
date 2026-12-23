@@ -1,0 +1,8 @@
+com\casualmanage\shared\protocol\UnsupportedProtocolVersionException.class
+com\casualmanage\shared\protocol\ResponseStatus.class
+com\casualmanage\shared\protocol\ProtocolMessages.class
+com\casualmanage\shared\protocol\ErrorPayload.class
+com\casualmanage\shared\protocol\LengthPrefixedJsonCodec.class
+com\casualmanage\shared\protocol\RequestEnvelope.class
+com\casualmanage\shared\protocol\JsonMessageCodec.class
+com\casualmanage\shared\protocol\ResponseEnvelope.class

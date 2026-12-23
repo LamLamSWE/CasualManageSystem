@@ -1,0 +1,12 @@
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\audit\AuditRequestHandlerTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\auth\AdministratorRequestHandlerTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\auth\AuthenticationServiceTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\auth\AuthorizationRouterTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\auth\LoginAttemptLimiterTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\auth\PasswordHasherTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\auth\ServerRequestDispatcherTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\auth\SessionRegistryTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\database\MariaDbConnectionFactoryTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\hr\HumanResourcesRequestHandlerTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\ServerConfigTest.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\server\src\test\java\com\casualmanage\server\TcpServerTest.java

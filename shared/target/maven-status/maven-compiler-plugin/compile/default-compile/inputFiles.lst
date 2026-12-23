@@ -1,0 +1,8 @@
+D:\DOCUMENT\PROJECTS\CasualManageSystem\shared\src\main\java\com\casualmanage\shared\protocol\ErrorPayload.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\shared\src\main\java\com\casualmanage\shared\protocol\JsonMessageCodec.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\shared\src\main\java\com\casualmanage\shared\protocol\LengthPrefixedJsonCodec.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\shared\src\main\java\com\casualmanage\shared\protocol\ProtocolMessages.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\shared\src\main\java\com\casualmanage\shared\protocol\RequestEnvelope.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\shared\src\main\java\com\casualmanage\shared\protocol\ResponseEnvelope.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\shared\src\main\java\com\casualmanage\shared\protocol\ResponseStatus.java
+D:\DOCUMENT\PROJECTS\CasualManageSystem\shared\src\main\java\com\casualmanage\shared\protocol\UnsupportedProtocolVersionException.java

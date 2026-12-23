@@ -1,0 +1,17 @@
+com\casualmanage\server\auth\ServerRequestDispatcherTest.class
+com\casualmanage\server\audit\AuditRequestHandlerTest$FakeRepository.class
+com\casualmanage\server\auth\LoginAttemptLimiterTest.class
+com\casualmanage\server\auth\PasswordHasherTest.class
+com\casualmanage\server\ServerConfigTest.class
+com\casualmanage\server\database\MariaDbConnectionFactoryTest.class
+com\casualmanage\server\audit\AuditRequestHandlerTest.class
+com\casualmanage\server\auth\AdministratorRequestHandlerTest$FakeRepository.class
+com\casualmanage\server\auth\AdministratorRequestHandlerTest.class
+com\casualmanage\server\auth\SessionRegistryTest$MutableClock.class
+com\casualmanage\server\auth\SessionRegistryTest.class
+com\casualmanage\server\TcpServerTest.class
+com\casualmanage\server\auth\AuthorizationRouterTest.class
+com\casualmanage\server\auth\LoginAttemptLimiterTest$MutableClock.class
+com\casualmanage\server\hr\HumanResourcesRequestHandlerTest$FakeRepository.class
+com\casualmanage\server\hr\HumanResourcesRequestHandlerTest.class
+com\casualmanage\server\auth\AuthenticationServiceTest.class

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.casualmanage.client.TcpClientTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.168 s -- in com.casualmanage.client.TcpClientTest
